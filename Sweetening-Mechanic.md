@@ -38,5 +38,3 @@ https://github.com/user-attachments/assets/4fdc6b94-7b4f-4785-9087-2dfd6c975f10
 ## Mod Support
 - Leatherworks
 - PineNeedleTea
-
-> Only likely candidate is Pine Needle Tea by Marcy, which will most likely be added some time in the future.
